@@ -65,7 +65,7 @@ def main():
     name = 'config/app.php'
     config = (root / name).read_text(encoding='utf-8')
     import re
-    match = re.search(r"('available_locales'\s*=>\s*\[)", config)
+    match = re.search(r"""(['"])available_locales\1\s*=>\s*\[""", config)
     if not match:
         raise RuntimeError('Unsupported available_locales configuration; manual review required')
     labels = {'zh': '简体中文', 'zh_TW': '繁體中文', 'zh-Jiang': '简体中文（兼容）'}
