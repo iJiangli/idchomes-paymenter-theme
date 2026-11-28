@@ -1,8 +1,8 @@
 {
   "AI-INSTALL.md": "b13ad7b953537c267649a5911ff0a1349f50dee9d3b0300d9f83b7eb751f5803",
   "LICENSE": "ccd84d83b2fc19ccbfc36555cad9f5e28d01317774c1bfaed25f1c72d7193e5a",
-  "README.md": "eb786db381ebb3e0d7891c12d8e22271669839ce30e2a9f1f3e2dc2069d50aec",
-  "USAGE.md": "cb7573479dc5f90c03a2f1df11e6290f98a64a8fc71b40d79c562543f1e4e62a",
+  "README.md": "c9b2406e74dfee0a80d6bcb9b18f8025154299b4019faca35309307cd41d0762",
+  "USAGE.md": "ff4deda87ff197a303209bc249bdd966fcd2540b9027633c9be76db1462df827",
   "core-baselines.json": "b06bfacd0bcd8deddca1a8c0c86526338a7657d6d777ab49a585b4230dd5aaaf",
   "install.py": "42e62db5de284ef3727ad6a225c970229ffd00fb8278de5a39b85b5f14730ff3",
   "integration/app/Admin/Actions/ResetColorsAction.php": "00b0a322a96b22e0a766b4e67a0bd508d4ed72102bcbb89a7822ac72d568ea8b",

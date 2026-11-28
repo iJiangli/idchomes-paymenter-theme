@@ -1,4 +1,4 @@
-# IDC.HOMES 主题包 · Paymenter 1.5.9
+﻿# IDC.HOMES 主题包 · Paymenter 1.5.9
 
 一套完整的 Paymenter 前台主题：品牌化配色、首页模块、产品目录、购物车、客户中心、工单页，外加配套的中英简繁语言文件。
 
@@ -10,7 +10,7 @@
 
 | 目录 / 文件 | 作用 |
 |---|---|
-| `themes/idchomes/` | 主题源码：视图（40 个 blade）、CSS、JS、`theme.php` 设置定义 |
+| `themes/idchomes/` | 主题源码：视图（41 个 blade）、CSS、JS、`theme.php` 设置定义 |
 | `public/idchomes/` | 主题编译后的 CSS/JS 资源 + `manifest.json` |
 | `public/idchomes-brand/` | Logo、插画、分类图标（可在后台换成自己的品牌） |
 | `lang/` | 4 套语言：`en`、`zh`（简体）、`zh_TW`（繁体）、`zh-Jiang`（简体兼容版）+ 3 个 Filament 用 JSON |
