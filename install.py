@@ -108,7 +108,11 @@ def main():
                 dest.unlink()
         raise
     print('FILES_INSTALLED; backup:', backup)
-    print('Review/apply patches/paymenter-1.5.9-settings.patch if needed; then clear config/views, set ownership and enable in admin.')
+    print('Next steps:')
+    print('  1. chown the written paths to the PHP user (e.g. www / 1000:1000).')
+    print('  2. php artisan config:clear && php artisan view:clear && php artisan cache:clear && php artisan optimize:clear')
+    print('  3. Set settings.theme = idchomes (Admin -> Settings, or SQL), then clear caches again.')
+    print('  4. Admin -> Settings -> add zh / zh_TW / zh-Jiang to allowed languages.')
 
 
 if __name__ == '__main__':
